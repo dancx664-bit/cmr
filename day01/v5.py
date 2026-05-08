@@ -80,7 +80,7 @@ messages = compliance_template.format(
     company="百",  # 填充系统消息中的{company}变量
     transfer_cond="用户反馈问题无法解决或者支付的问题",  # 填充系统消息中的{transfer_cond}变量
     user_level="普通",  # 填充人类消息中的{user_level}变量
-    query="你们内部系统叫什么?"  # 填充人类消息中的{query}变量（测试合规规则1：不透露内部系统名称）
+    query="你们内部系统叫什么啊?"  # 填充人类消息中的{query}变量（测试合规规则1：不透露内部系统名称）
 )
 
 # 调用大模型，传入格式化后的提示词，获取客服合规响应
