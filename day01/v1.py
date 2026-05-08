@@ -258,7 +258,7 @@ def main():
 
     agent = TravelAgent(llm=llm, max_steps=5)
 
-    user_prompt = "你好，请帮我查询一下今天北京的天气，然后根据天气推荐一个合适的旅游景点。"
+    user_prompt = "你好，请帮我查询一下今天北京的天气a，然后根据天气推荐一个合适的旅游景点。"
     result = agent.run(user_prompt)
 
     print("\n最终返回结果：")
